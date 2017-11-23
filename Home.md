@@ -10,7 +10,7 @@ public class HelloWorld {
 * eclipse 설치 및 Github 저장소 생성
 * markup 문법 사용
 
->학습한 내용을 정리하는 습관을 들인다.
+>학습한 내용을 정리하는 습관을 들인다. <br/>
  반드시 학습한 내용을 문서로 작성한다.
 
 * eclipse 프로젝트와 Github 저장소 연결 <br/>
