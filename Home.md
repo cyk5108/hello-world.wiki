@@ -14,5 +14,6 @@ public class HelloWorld {
  반드시 학습한 내용을 문서로 작성하기!
 
 * eclipse 프로젝트와 Github 저장소 연결 <br/>
-Team 메뉴 - Add to index - Commit <br/>
-**commit: local 저장소에 소스코드를 저장하는 것 <br/>
+Team 메뉴 - Add to index - Commit <br/> - Push Branch master
+**commit: local pc의 저장소에 변경된 내용을 반영하는 과정 <br/>
+**push: 외부 저장소에 소스코드를 올리는 것 <br/>
