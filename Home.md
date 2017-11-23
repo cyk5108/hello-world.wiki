@@ -1,19 +1,17 @@
 ## 학습내용 정리
 * Hello World 출력
-* eclipse 설치 및 Github 저장소 생성
-* markup 문법 사용
-
->학습한 내용을 정리하는 습관을 들이는 게 좋다.
- 반드시 학습한 내용을 문서로 작성하기!
-
 ````
-
 public class HelloWorld {
 	public static void main(String[] args) {
 		System.out.println("Hello World");
 	}
 }
 ````
+* eclipse 설치 및 Github 저장소 생성
+* markup 문법 사용
+
+>학습한 내용을 정리하는 습관을 들이는 게 좋다.
+ 반드시 학습한 내용을 문서로 작성하기!
 
 * eclipse 프로젝트와 Github 저장소 연결 <br/>
 Team 메뉴 - Add to index - Commit <br/>
