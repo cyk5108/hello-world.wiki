@@ -18,4 +18,5 @@ Team 메뉴 - Add to index - Commit <br/> - Push Branch master
 **commit: local pc의 저장소에 변경된 내용을 반영하는 과정 <br/>
 **push: 외부 저장소에 소스코드를 올리는 것 <br/>
 
->commit message를 명확하게 작성한다.
+>commit message를 명확하게 작성한다. <br/>
+ 반복 학습을 통해 개발 환경 세팅에 대한 두려움을 버려라.<br/>
