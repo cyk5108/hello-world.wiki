@@ -1,6 +1,5 @@
 ## 학습내용 정리
-Hello World 출력
-
+* Hello World 출력
 * eclipse 설치 및 Github 저장소 생성
 * markup 문법 사용
 
@@ -15,3 +14,7 @@ public class HelloWorld {
 	}
 }
 ````
+
+* eclipse 프로젝트와 Github 저장소 연결 <br/>
+Team 메뉴 - Add to index - Commit <br/>
+**commit: local 저장소에 소스코드를 저장하는 것 <br/>
